@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adaptive IDS Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1>🛡 Adaptive IDS Dashboard</h1>
+
+    <!-- STATS -->
+    <div class="cards">
+        <div class="card-box">
+            <h3>Total</h3>
+            <p id="total">0</p>
+        </div>
+
+        <div class="card-box">
+            <h3>Attacks</h3>
+            <p id="attacks">0</p>
+        </div>
+
+        <div class="card-box">
+            <h3>Normal</h3>
+            <p id="normal">0</p>
+        </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="controls">
+        <button onclick="startDetection()" class="btn">▶ Run Detection</button>
+        <button onclick="stopDetection()" class="btn">⏹ Stop Detection</button>
+    </div>
+
+    <!-- STATUS -->
+    <h2 id="status">System Monitoring...</h2>
+
+    <!-- ALERT BOX -->
+    <div id="alert-box" class="alert-box"></div>
+
+    <!-- CHART -->
+    <div class="chart-box">
+        <canvas id="chart"></canvas>
+    </div>
+
+    <!-- LOGS -->
+    <div class="logs-box">
+        <h3>📜 Attack History</h3>
+        <div id="logs"></div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+
+</body>
+</html>

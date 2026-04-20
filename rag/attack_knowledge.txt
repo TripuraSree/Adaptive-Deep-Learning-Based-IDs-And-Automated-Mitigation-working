@@ -1,0 +1,9 @@
+Normal traffic means safe network behavior.
+
+DOS attack floods the system with traffic.
+
+Probe attack scans network vulnerabilities.
+
+R2L attack tries remote access.
+
+U2R attack tries to gain root privileges.
